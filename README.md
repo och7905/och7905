@@ -66,7 +66,7 @@
 | **[Personal_Website_Deployment](https://github.com/och7905/Personal_Website_Deployment)** | 개인 포트폴리오 및 진행 프로젝트 아카이브 웹사이트 구축·배포 | `TypeScript`, `JavaScript`, `GitHub Pages` |
 | **[portfolio-template](https://github.com/och7905/portfolio-template)** | GDGoC 대전대학교 워크숍 참가자용 오픈소스 웹 포트폴리오 템플릿 | `HTML/CSS`, `JavaScript`, `Open Source` |
 | **Smart Study-Focus AIoT System** | Arduino UNO R4 WiFi 및 oneM2M(Mobius) 플랫폼 기반 학습자 집중력·자세 케어 AIoT 서비스 | `C++`, `oneM2M`, `IoT`, `Python` |
-| **AI Local Trend Marketing Assistant** | 대전 지역 소상공인 대상 AI 기반 로컬 트렌드 분석 및 마케팅 지원 웹 프로토타입 | `Python`, `FastAPI`, `LLM`, `Web` |
+| **[Hacathon_AI-Project](https://github.com/och7905/Hacathon_AI-Project)** | 2026 DSC 공유대학 AI 실전 프로젝트 챌린지(우수상) — 소상공인 온라인 홍보 개선 AI 마케팅 콘텐츠 생성 서비스 | `TypeScript`, `Web`, `Generative AI`, `Prompt Engineering` |
 
 ---
 
