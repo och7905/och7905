@@ -1,7 +1,6 @@
-<div align="center">
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=180&section=header&text=Changhyeon%20Oh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=200&section=header&text=Changhyeon%20Oh&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Backend%20Engineer%20%7C%20AIONE%20LAB%20Lead&descSize=16&descAlignY=62&descColor=cbd5e1" width="100%" alt="Changhyeon Oh Header Banner" />
+<div align="center">
 
 <h3>모델의 가능성을 실제 서비스의 가치로 연결하는 AI &amp; 백엔드 개발자 오창현입니다.</h3>
 
@@ -81,10 +80,10 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=och7905&show_icons=true&theme=transparent&title_color=3b82f6&icon_color=3b82f6&text_color=64748b&border_color=94a3b8&border_radius=8" alt="och7905's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=och7905&layout=compact&theme=transparent&title_color=3b82f6&text_color=64748b&border_color=94a3b8&border_radius=8" alt="och7905's Top Languages" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=och7905&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=och7905&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
