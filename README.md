@@ -65,15 +65,20 @@
 | **[Vision-UP](https://github.com/och7905/Vision-UP)** | 영상 속 물리적 단서(질량 추정) 검증을 통한 자동 음향 생성(PAVAS) 개선 연구 | `Python`, `PyTorch`, `Computer Vision`, `Audio` |
 | **[Personal_Website_Deployment](https://github.com/och7905/Personal_Website_Deployment)** | 개인 포트폴리오 및 진행 프로젝트 아카이브 웹사이트 구축·배포 | `TypeScript`, `JavaScript`, `GitHub Pages` |
 | **[portfolio-template](https://github.com/och7905/portfolio-template)** | GDGoC 대전대학교 워크숍 참가자용 오픈소스 웹 포트폴리오 템플릿 | `HTML/CSS`, `JavaScript`, `Open Source` |
+| **Smart Study-Focus AIoT System** | Arduino UNO R4 WiFi 및 oneM2M(Mobius) 플랫폼 기반 학습자 집중력·자세 케어 AIoT 서비스 | `C++`, `oneM2M`, `IoT`, `Python` |
+| **AI Local Trend Marketing Assistant** | 대전 지역 소상공인 대상 AI 기반 로컬 트렌드 분석 및 마케팅 지원 웹 프로토타입 | `Python`, `FastAPI`, `LLM`, `Web` |
 
 ---
 
 ## 🏆 Awards, Certifications & Activities
 
 - 🥇 **소셜벤처 해커톤 대상** 수상
+- 🏆 **2026학년도 초중고대 연합 창업경진대회 (대학부) 최우수상** (대전대학교 총장상)
 - 🥈 **2026 DSC 공유대학 AI 실전 프로젝트 챌린지 우수상** 수상
 - ✈️ **2027 UNLV 해외 연수 프로그램** 합격
 - 🧑‍💻 **AIONE LAB 3기 랩장** (대전대학교 컴퓨터공학과 AI 전공 연구실)
+- 🚀 **GDGoC 대전대학교 (Google Developer Groups on Campus)** 워크숍 운영 (`Collect & Create: Agentic AI`)
+- 📢 **대전대학교 SW중심대학사업단 공식 서포터즈** 및 이산수학 전공 피어 튜터 (우수 장학금 수혜)
 - 🎖️ **대한민국 해병대 병 1291기** 병장 만기전역
 
 ---
