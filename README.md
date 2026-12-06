@@ -60,6 +60,7 @@
 
 | 프로젝트 | 핵심 내용 | 주요 기술 |
 | :--- | :--- | :--- |
+| **[algo-pulse](https://github.com/och7905/algo-pulse)** | 본인 SNS 계정 세션 기반 개인화 알고리즘 역분석 및 실시간 트렌드 탐지 데스크톱 앱 (Zero-Trust 로컬 세션 격리·마스킹, 다중 채널 라우팅 및 `.exe` 배포) | `Python`, `CustomTkinter`, `Agent-Reach`, `Gemini API`, `PyInstaller` |
 | **[docu-pilot](https://github.com/och7905/docu-pilot)** | 비전공자를 위한 AI 기반 Word(.docx)·PPT(.pptx) 문서 자동화 데스크톱 앱 (로컬 LLM·API 하이브리드 및 스마트 표 양식 자동 채우기) | `Python`, `CustomTkinter`, `Ollama`, `Document Automation` |
 | **[DJU-AIONE/AIONE_LAB](https://github.com/DJU-AIONE/AIONE_LAB)** | 연구실 공식 웹사이트 및 Google Apps Script 기반 신입 연구원 지원·관리 포털 구축 | `Google Apps Script`, `Web`, `GitHub Pages` |
 | **[agv-oht-multimodal-predictive-maintenance](https://github.com/och7905/agv-oht-multimodal-predictive-maintenance)** | 센서 시계열 데이터와 열화상 이미지를 결합한 멀티모달 설비 예지보전 프로토타입 | `Python`, `PyTorch`, `OpenCV`, `Multimodal AI` |
