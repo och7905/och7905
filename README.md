@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=180&section=header&text=Changhyeon%20Oh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
+![오창현 (Changhyeon Oh) - AI & 백엔드 개발자 GitHub 프로필](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=180&section=header&text=Changhyeon%20Oh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
 <div align="center">
 
