@@ -64,12 +64,12 @@
 | **[docu-pilot-showcase](https://github.com/och7905/docu-pilot-showcase)** | 비전공자를 위한 AI 기반 Word(.docx)·PPT(.pptx) 문서 자동화 데스크톱 앱 (로컬 LLM·API 하이브리드 및 스마트 표 양식 자동 채우기) | `Python`, `CustomTkinter`, `Ollama`, `Document Automation` |
 | **[privacy-guard-ai-showcase](https://github.com/och7905/privacy-guard-ai-showcase)** | 공문·문서, SNS 업로드 전 위치 단서, 현장·행사 초상권을 외부 서버 전송 없이 로컬에서 탐지·비식별화하는 Windows 데스크톱 앱 | `Python`, `On-Device AI`, `Computer Vision`, `PyInstaller` |
 | **[DJU-AIONE/AIONE_LAB](https://github.com/DJU-AIONE/AIONE_LAB)** | 연구실 공식 웹사이트 및 Google Apps Script 기반 신입 연구원 지원·관리 포털 구축 | `Google Apps Script`, `Web`, `GitHub Pages` |
-| **[agv-oht-multimodal-predictive-maintenance-showcase](https://github.com/och7905/agv-oht-multimodal-predictive-maintenance-showcase)** | 센서 시계열 데이터와 열화상 이미지를 결합한 멀티모달 설비 예지보전 프로토타입 | `Python`, `PyTorch`, `OpenCV`, `Multimodal AI` |
 | **[Vision-UP](https://github.com/och7905/Vision-UP)** | 영상 속 물리적 단서(질량 추정) 검증을 통한 자동 음향 생성(PAVAS) 개선 연구 | `Python`, `PyTorch`, `Computer Vision`, `Audio` |
+| **[Hacathon_AI-Project-showcase](https://github.com/och7905/Hacathon_AI-Project-showcase)** | 2026 DSC 공유대학 AI 실전 프로젝트 챌린지(우수상) — 소상공인 온라인 홍보 개선 AI 마케팅 콘텐츠 생성 서비스 | `TypeScript`, `Web`, `Generative AI`, `Prompt Engineering` |
+| **[agv-oht-multimodal-predictive-maintenance-showcase](https://github.com/och7905/agv-oht-multimodal-predictive-maintenance-showcase)** | 센서 시계열 데이터와 열화상 이미지를 결합한 멀티모달 설비 예지보전 프로토타입 | `Python`, `PyTorch`, `OpenCV`, `Multimodal AI` |
+| **Smart Study-Focus AIoT System** | Arduino UNO R4 WiFi 및 oneM2M(Mobius) 플랫폼 기반 학습자 집중력·자세 케어 AIoT 서비스 | `C++`, `oneM2M`, `IoT`, `Python` |
 | **[Personal_Website_Deployment](https://github.com/och7905/Personal_Website_Deployment)** | 개인 포트폴리오 및 진행 프로젝트 아카이브 웹사이트 구축·배포 | `TypeScript`, `JavaScript`, `GitHub Pages` |
 | **[portfolio-template](https://github.com/och7905/portfolio-template)** | GDGoC 대전대학교 워크숍 참가자용 오픈소스 웹 포트폴리오 템플릿 | `HTML/CSS`, `JavaScript`, `Open Source` |
-| **Smart Study-Focus AIoT System** | Arduino UNO R4 WiFi 및 oneM2M(Mobius) 플랫폼 기반 학습자 집중력·자세 케어 AIoT 서비스 | `C++`, `oneM2M`, `IoT`, `Python` |
-| **[Hacathon_AI-Project-showcase](https://github.com/och7905/Hacathon_AI-Project-showcase)** | 2026 DSC 공유대학 AI 실전 프로젝트 챌린지(우수상) — 소상공인 온라인 홍보 개선 AI 마케팅 콘텐츠 생성 서비스 | `TypeScript`, `Web`, `Generative AI`, `Prompt Engineering` |
 
 ---
 
