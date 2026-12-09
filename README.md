@@ -61,7 +61,7 @@
 | **[privacy-guard-ai-showcase](https://github.com/och7905/privacy-guard-ai-showcase)** | 공문·문서, SNS 업로드 전 위치 단서, 현장·행사 초상권을 외부 서버 전송 없이 로컬에서 탐지·비식별화하는 Windows 데스크톱 앱 | `Python`, `On-Device AI`, `Computer Vision`, `PyInstaller` |
 | **[code-mentor-guard-showcase](https://github.com/och7905/code-mentor-guard-showcase)** | AI 생성 코드 복붙 방지 및 구조·의존관계 분석, 이해 확인 퀴즈, 직접 수정·diff 피드백 루프로 자기주도 학습을 유도하는 AI 코딩 멘토 스킬 쇼케이스 | `Python`, `AI Mentor`, `Code Guardrail`, `CLI / Skill` |
 | **[DJU-AIONE/AIONE_LAB](https://github.com/DJU-AIONE/AIONE_LAB)** | 연구실 공식 웹사이트 및 Google Apps Script 기반 신입 연구원 지원·관리 포털 구축 | `Google Apps Script`, `Web`, `GitHub Pages` |
-| **[Vision-UP](https://github.com/och7905/Vision-UP)** | 영상 속 물리적 단서(질량 추정) 검증을 통한 자동 음향 생성(PAVAS) 개선 연구 | `Python`, `PyTorch`, `Computer Vision`, `Audio` |
+| **[Vision-UP-Physics-Audio-Showcase](https://github.com/och7905/Vision-UP-Physics-Audio-Showcase)** | 영상 속 물리적 단서(질량 추정) 검증을 통한 자동 음향 생성(PAVAS) 개선 연구 | `Python`, `PyTorch`, `Computer Vision`, `Audio` |
 | **[Hacathon_AI-Project-showcase](https://github.com/och7905/Hacathon_AI-Project-showcase)** | 2026 DSC 공유대학 AI 실전 프로젝트 챌린지(우수상) — 소상공인 온라인 홍보 개선 AI 마케팅 콘텐츠 생성 서비스 | `TypeScript`, `Web`, `Generative AI`, `Prompt Engineering` |
 | **[agv-oht-multimodal-predictive-maintenance-showcase](https://github.com/och7905/agv-oht-multimodal-predictive-maintenance-showcase)** | 센서 시계열 데이터와 열화상 이미지를 결합한 멀티모달 설비 예지보전 프로토타입 | `Python`, `PyTorch`, `OpenCV`, `Multimodal AI` |
 | **Smart Study-Focus AIoT System** | Arduino UNO R4 WiFi 및 oneM2M(Mobius) 플랫폼 기반 학습자 집중력·자세 케어 AIoT 서비스 | `C++`, `oneM2M`, `IoT`, `Python` |
