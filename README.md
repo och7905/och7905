@@ -1,4 +1,6 @@
-![오창현 (Changhyeon Oh) - AI & 백엔드 개발자 GitHub 프로필](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=180&section=header&text=Changhyeon%20Oh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
+<div align="center">
+  <img src="docs/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="오창현 (Changhyeon Oh) - AI &amp; 백엔드 개발자 GitHub 프로필" />
+</div>
 
 <div align="center">
 
@@ -102,5 +104,5 @@
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="docs/M2_modern_tokyonight_term_footer_animated.gif" width="100%" alt="Footer Animation" />
 </div>
