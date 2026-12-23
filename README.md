@@ -56,6 +56,7 @@
 
 | 프로젝트 | 핵심 내용 | 주요 기술 |
 | :--- | :--- | :--- |
+| **[gridguard-hvac-showcase](https://github.com/och7905/gridguard-hvac-showcase)** | 공간 등급제·결정론적 하드 가드레일 기반 캠퍼스 HVAC 에너지 절감 시뮬레이터 및 관제 대시보드 (가정치 기준 -17.1% 절감 시뮬레이션, Shadow Mode·Kill Switch·승인 게이트 내장) | `Python`, `FastAPI`, `HTML/CSS/JS`, `Mock MQTT`, `Hard Guardrail` |
 | **[algo-pulse-showcase](https://github.com/och7905/algo-pulse-showcase)** | 본인 SNS 계정 세션 기반 개인화 알고리즘 역분석 및 실시간 트렌드 탐지 데스크톱 앱 (Zero-Trust 로컬 세션 격리·마스킹, 다중 채널 라우팅 및 `.exe` 배포) | `Python`, `CustomTkinter`, `Agent-Reach`, `Gemini API`, `PyInstaller` |
 | **[docu-pilot-showcase](https://github.com/och7905/docu-pilot-showcase)** | 비전공자를 위한 AI 기반 Word(.docx)·PPT(.pptx) 문서 자동화 데스크톱 앱 (로컬 LLM·API 하이브리드 및 스마트 표 양식 자동 채우기) | `Python`, `CustomTkinter`, `Ollama`, `Document Automation` |
 | **[privacy-guard-ai-showcase](https://github.com/och7905/privacy-guard-ai-showcase)** | 공문·문서, SNS 업로드 전 위치 단서, 현장·행사 초상권을 외부 서버 전송 없이 로컬에서 탐지·비식별화하는 Windows 데스크톱 앱 | `Python`, `On-Device AI`, `Computer Vision`, `PyInstaller` |
