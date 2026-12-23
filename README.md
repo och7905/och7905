@@ -58,6 +58,7 @@
 
 | 프로젝트 | 핵심 내용 | 주요 기술 |
 | :--- | :--- | :--- |
+| **[edge-track-blackjack](https://github.com/och7905/edge-track-blackjack)** | 확률 연구·연습용 유한 덱 블랙잭 잔여 슈(A~K) 추적 및 정밀 DP 기반 기댓값(EV) 의사결정 시뮬레이터 오프라인 웹 앱 (Hi-Lo 카운팅·인덱스 편차 탐지, 5개 액션 조건부 EV 비교 및 30만 핸드 몬테카를로 백테스트 검증) | `Python`, `FastAPI`, `NumPy`, `HTML/CSS/JS`, `DP / Monte Carlo` |
 | **[MyTimePyo_showcase](https://github.com/och7905/MyTimePyo_showcase)** | 대전대학교 시간표·학점·졸업자가진단·출석·공지·학식 올인원 캠퍼스 웹 앱 (엑셀·에브리타임 스크린샷 OCR 자동 인식, 55개+ 학과 졸업기준·캠퍼스맵 동선 경고, GitHub Actions 스냅샷·Vercel 프록시 이중 구조) | `React`, `TypeScript`, `Tailwind CSS`, `SheetJS`, `Tesseract.js` |
 | **[github-logo-studio](https://github.com/och7905/github-logo-studio)** | GitHub README용 픽셀·모던 로고 및 투명 배경 애니메이션 GIF89a 제작·검증 AI 에이전트 Skill & 레퍼런스 아카이브 (무의존성 인코더·전 프레임 검증기 내장, 레퍼런스 13종 수록) | `Node.js`, `PowerShell`, `GIF89a`, `SVG`, `AI Skill` |
 | **[gridguard-hvac-showcase](https://github.com/och7905/gridguard-hvac-showcase)** | 공간 등급제·결정론적 하드 가드레일 기반 캠퍼스 HVAC 에너지 절감 시뮬레이터 및 관제 대시보드 (가정치 기준 -17.1% 절감 시뮬레이션, Shadow Mode·Kill Switch·승인 게이트 내장) | `Python`, `FastAPI`, `HTML/CSS/JS`, `Mock MQTT`, `Hard Guardrail` |
