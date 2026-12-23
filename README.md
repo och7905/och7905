@@ -58,6 +58,7 @@
 
 | 프로젝트 | 핵심 내용 | 주요 기술 |
 | :--- | :--- | :--- |
+| **[github-logo-studio](https://github.com/och7905/github-logo-studio)** | GitHub README용 픽셀·모던 로고 및 투명 배경 애니메이션 GIF89a 제작·검증 AI 에이전트 Skill & 레퍼런스 아카이브 (무의존성 인코더·전 프레임 검증기 내장, 레퍼런스 13종 수록) | `Node.js`, `PowerShell`, `GIF89a`, `SVG`, `AI Skill` |
 | **[gridguard-hvac-showcase](https://github.com/och7905/gridguard-hvac-showcase)** | 공간 등급제·결정론적 하드 가드레일 기반 캠퍼스 HVAC 에너지 절감 시뮬레이터 및 관제 대시보드 (가정치 기준 -17.1% 절감 시뮬레이션, Shadow Mode·Kill Switch·승인 게이트 내장) | `Python`, `FastAPI`, `HTML/CSS/JS`, `Mock MQTT`, `Hard Guardrail` |
 | **[algo-pulse-showcase](https://github.com/och7905/algo-pulse-showcase)** | 본인 SNS 계정 세션 기반 개인화 알고리즘 역분석 및 실시간 트렌드 탐지 데스크톱 앱 (Zero-Trust 로컬 세션 격리·마스킹, 다중 채널 라우팅 및 `.exe` 배포) | `Python`, `CustomTkinter`, `Agent-Reach`, `Gemini API`, `PyInstaller` |
 | **[docu-pilot-showcase](https://github.com/och7905/docu-pilot-showcase)** | 비전공자를 위한 AI 기반 Word(.docx)·PPT(.pptx) 문서 자동화 데스크톱 앱 (로컬 LLM·API 하이브리드 및 스마트 표 양식 자동 채우기) | `Python`, `CustomTkinter`, `Ollama`, `Document Automation` |
