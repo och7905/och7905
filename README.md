@@ -78,7 +78,7 @@
 
 ## 🏆 Awards, Certifications & Activities
 
-- 🥈 **Vision-UP 진로탐색학점제 2등 수상 및 장학금 수혜** (팀 AIONE+ / 물리 기반 자동 음향 생성(PAVAS) 개선 연구) `2026.12`
+- 🥈 **Vision-UP 진로탐색학점제 2등 수상 및 장학금 수혜** (팀 AIONE+ 팀장 / 물리 기반 자동 음향 생성(PAVAS) 개선 연구) `2026.12`
 - 🚀 **GDGoC 대전대학교 (Google Developer Groups on Campus) 오픈 세션 운영** (`Collect & Create: Agentic AI`) `2026.12`
 - 🧑‍💻 **AIONE LAB 3기 랩장** (대전대학교 컴퓨터공학과 AI 전공 연구실 / 2025.04 학부연구생 입실, 2026.03 랩장) `2025.04 ~`
 - 📚 **공동 (1기) — CS 전공 역량 및 직무 스터디** (자료구조·알고리즘·DB 복습 및 데이터 분석 자격증 준비) `2026.03 ~`
