@@ -67,7 +67,7 @@
 | **[privacy-guard-ai-showcase](https://github.com/och7905/privacy-guard-ai-showcase)** | 공문·문서, SNS 업로드 전 위치 단서, 현장·행사 초상권을 외부 서버 전송 없이 로컬에서 탐지·비식별화하는 Windows 데스크톱 앱 | `Python`, `On-Device AI`, `Computer Vision`, `PyInstaller` |
 | **[code-mentor-guard-showcase](https://github.com/och7905/code-mentor-guard-showcase)** | AI 생성 코드 복붙 방지 및 구조·의존관계 분석, 이해 확인 퀴즈, 직접 수정·diff 피드백 루프로 자기주도 학습을 유도하는 AI 코딩 멘토 스킬 쇼케이스 | `Python`, `AI Mentor`, `Code Guardrail`, `CLI / Skill` |
 | **[DJU-AIONE/AIONE_LAB](https://github.com/DJU-AIONE/AIONE_LAB)** | 연구실 공식 웹사이트 및 Google Apps Script 기반 신입 연구원 지원·관리 포털 구축 | `Google Apps Script`, `Web`, `GitHub Pages` |
-| **[Vision-UP-Physics-Audio-Showcase](https://github.com/och7905/Vision-UP-Physics-Audio-Showcase)** | 영상 속 물리적 단서(질량 추정) 검증을 통한 자동 음향 생성(PAVAS) 개선 연구 | `Python`, `PyTorch`, `Computer Vision`, `Audio` |
+| **[Vision-UP-Physics-Audio-Showcase](https://github.com/och7905/Vision-UP-Physics-Audio-Showcase)** | Vision-UP 진로탐색학점제(2등·장학금 수혜) — 영상 속 물리적 단서(질량 추정) 검증을 통한 자동 음향 생성(PAVAS) 개선 연구 | `Python`, `PyTorch`, `Computer Vision`, `Audio` |
 | **[Hacathon_AI-Project-showcase](https://github.com/och7905/Hacathon_AI-Project-showcase)** | 2026 DSC 공유대학 AI 실전 프로젝트 챌린지(우수상) — 소상공인 온라인 홍보 개선 AI 마케팅 콘텐츠 생성 서비스 | `TypeScript`, `Web`, `Generative AI`, `Prompt Engineering` |
 | **[agv-oht-multimodal-predictive-maintenance-showcase](https://github.com/och7905/agv-oht-multimodal-predictive-maintenance-showcase)** | 센서 시계열 데이터와 열화상 이미지를 결합한 멀티모달 설비 예지보전 프로토타입 | `Python`, `PyTorch`, `OpenCV`, `Multimodal AI` |
 | **Smart Study-Focus AIoT System** | Arduino UNO R4 WiFi 및 oneM2M(Mobius) 플랫폼 기반 학습자 집중력·자세 케어 AIoT 서비스 | `C++`, `oneM2M`, `IoT`, `Python` |
@@ -78,6 +78,7 @@
 
 ## 🏆 Awards, Certifications & Activities
 
+- 🥈 **Vision-UP 진로탐색학점제 2등 수상 및 장학금 수혜** (팀 AIONE+ / 물리 기반 자동 음향 생성(PAVAS) 개선 연구) `2026.12`
 - 🚀 **GDGoC 대전대학교 (Google Developer Groups on Campus) 오픈 세션 운영** (`Collect & Create: Agentic AI`) `2026.12`
 - 🧑‍💻 **AIONE LAB 3기 랩장** (대전대학교 컴퓨터공학과 AI 전공 연구실 / 2025.04 학부연구생 입실, 2026.03 랩장) `2025.04 ~`
 - 📚 **공동 (1기) — CS 전공 역량 및 직무 스터디** (자료구조·알고리즘·DB 복습 및 데이터 분석 자격증 준비) `2026.03 ~`
