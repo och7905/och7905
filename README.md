@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="docs/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="오창현 (Changhyeon Oh) - AI &amp; 백엔드 개발자 GitHub 프로필" />
+  <img src="docs/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="오창현 (Changhyeon Oh) - AI 서비스 개발자 GitHub 프로필" />
 </div>
 
 <div align="center">
 
-<h3>모델의 가능성을 실제 서비스의 가치로 연결하는 AI &amp; 백엔드 개발자 오창현입니다.</h3>
+<h3>모델의 가능성을 실제 서비스의 가치로 연결하는 AI 서비스 개발자 오창현입니다.</h3>
 
 <p>
   <a href="https://och7905.github.io/Personal_Website_Deployment/">
@@ -82,8 +82,8 @@
 - 🚀 **GDGoC 대전대학교 (Google Developer Groups on Campus) 오픈 세션 운영** (`Collect & Create: Agentic AI`) `2026.12`
 - 🧑‍💻 **AIONE LAB 3기 랩장** (대전대학교 컴퓨터공학과 AI 전공 연구실 / 2025.04 학부연구생 입실, 2026.03 랩장) `2025.04 ~`
 - 📚 **공동 (1기) — CS 전공 역량 및 직무 스터디** (자료구조·알고리즘·DB 복습 및 데이터 분석 자격증 준비) `2026.03 ~`
-- 🏛️ **한국통신학회 (KICS) 학생회원** (AI·차세대 네트워크·지능형 통신 학술 동향 탐색 및 교류) `2026 ~`
-- 🎓 **전공 Level-Up 튜터링 피어 튜터** (이산수학 / 우수 튜터 장학금 수혜) `2026.04 ~ 2026.12`
+- 🏛️ **한국통신학회 (KICS) 학생회원** (AI·차세대 네트워크·지능형 통신 학술 동향 탐색 및 교류) `2026`
+- 🎓 **전공 Level-Up 튜터링 피어 튜터** (이산수학 / 우수 튜터 장학금 수혜) `2026.03 ~ 2026.07`
 - 📢 **대전대학교 SW중심대학사업단 공식 서포터즈 2기** (우수 활동 장학금 수혜) `2026.03 ~ 2026.12`
 - ✈️ **2027 UNLV 해외 연수 프로그램 합격** (SW·AI 융합 분야 / CES 2027 참가 예정) `2026.11`
 - 🥈 **2026 DSC 공유대학 AI 실전 프로젝트 챌린지 우수상** (우송대학교 앵커사업단) `2026.11`
