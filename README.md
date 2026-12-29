@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="docs/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="오창현 (Changhyeon Oh) - AI 서비스 개발자 GitHub 프로필" />
+  <img src="docs/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="오창현 (Changhyeon Oh) - AI &amp; 백엔드 개발자 GitHub 프로필" />
 </div>
 
 <div align="center">
 
-<h3>모델의 가능성을 실제 서비스의 가치로 연결하는 AI 서비스 개발자 오창현입니다.</h3>
+<h3>모델의 가능성을 실제 서비스의 가치로 연결하는 AI &amp; 백엔드 개발자 오창현입니다.</h3>
 
 <p>
   <a href="https://och7905.github.io/Personal_Website_Deployment/">
