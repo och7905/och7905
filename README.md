@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="오창현 (Changhyeon Oh) - AI &amp; 백엔드 개발자 GitHub 프로필" />
+<img src="docs/M2_modern_tokyonight_term_header_animated.gif" width="100%" alt="오창현 (Changhyeon Oh) - AI &amp; 백엔드 개발자 GitHub 프로필" />
 </div>
 
 <div align="center">
@@ -7,15 +7,15 @@
 <h3>모델의 가능성을 실제 서비스의 가치로 연결하는 AI &amp; 백엔드 개발자 오창현입니다.</h3>
 
 <p>
-  <a href="https://och7905.github.io/Personal_Website_Deployment/">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://dju-aione.github.io/AIONE_LAB/">
-    <img src="https://img.shields.io/badge/AIONE_LAB-1D4ED8?style=for-the-badge&logo=google-scholar&logoColor=white" alt="AIONE LAB" />
-  </a>
-  <a href="https://blog.naver.com/och7905">
-    <img src="https://img.shields.io/badge/Tech_Blog-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Tech Blog" />
-  </a>
+<a href="https://och7905.github.io/Personal_Website_Deployment/">
+<img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://dju-aione.github.io/AIONE_LAB/">
+<img src="https://img.shields.io/badge/AIONE_LAB-1D4ED8?style=for-the-badge&logo=google-scholar&logoColor=white" alt="AIONE LAB" />
+</a>
+<a href="https://blog.naver.com/och7905">
+<img src="https://img.shields.io/badge/Tech_Blog-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Tech Blog" />
+</a>
 </p>
 
 </div>
@@ -44,12 +44,18 @@
 ### AI / Data
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ### Backend & Infra
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux_(Ubuntu)-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
 
 ---
@@ -88,7 +94,7 @@
 - ✈️ **2027 UNLV 해외 연수 프로그램 합격** (SW·AI 융합 분야 / CES 2027 참가 예정) `2026.11`
 - 🥈 **2026 DSC 공유대학 AI 실전 프로젝트 챌린지 우수상** (우송대학교 앵커사업단) `2026.11`
 - 🏆 **2026학년도 초중고대 연합 창업경진대회 (대학부) 최우수상** (대전대학교 총장상) `2026.11`
-- 📜 **국가공인 AICE Associate 교육과정 및 제5회 CO-Week Academy 집중과정 수료** (AI·데이터·LLM 보안 이수) `2026.07 ~ 2026.11`
+- 📜 **국가공인 AICE Associate 교육과정 및 제5회 CO-Week Academy 집중과정 수료** (AI·데이터·LLM 보안 이수) `2026.06 ~ 2026.11`
 - 🥇 **소셜벤처 해커톤 대상** (대전권대학 산학협의체 회장상) `2026.10`
 - 💡 **COSS 지능 IoT 해커톤 (1·2회) 및 KETI 오픈플랫폼(Mobius)·CO-SHOW 챌린지 참가** (AI·IoT 융합 서비스 개발) `2025 ~ 2026`
 - 🫡 **대한민국 해병대 병 1291기 병장 만기전역** `2023.02 ~ 2024.08`
@@ -100,13 +106,13 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=och7905&theme=tokyonight" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=och7905&theme=tokyonight" width="100%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=och7905&theme=tokyonight" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=och7905&theme=tokyonight" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=och7905&theme=tokyonight" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=och7905&theme=tokyonight" width="49%" />
 </p>
 
 <div align="center">
-  <img src="docs/M2_modern_tokyonight_term_footer_animated.gif" width="100%" alt="Footer Animation" />
+<img src="docs/M2_modern_tokyonight_term_footer_animated.gif" width="100%" alt="Footer Animation" />
 </div>
